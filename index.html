@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dra. Cielo Weksler | Medicina estética y funcional</title>
-<meta name="description" content="Agendá tu turno con la Dra. Cielo Weksler. Medicina estética y funcional en Belgrano, Buenos Aires.">
+<title>Propuesta de diseño | Dra. Cielo Weksler</title>
+<!-- MUESTRA: al aprobarse, quitar robots, el aviso .muestra y restaurar title y og -->
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="description" content="Propuesta de diseño para el link de la bio. No es un sitio oficial.">
 <meta name="theme-color" content="#e6dbd4">
-<meta property="og:title" content="Dra. Cielo Weksler | Medicina estética y funcional">
-<meta property="og:description" content="Belleza que respira. Agendá tu turno.">
+<meta property="og:title" content="Propuesta de diseño | Dra. Cielo Weksler">
+<meta property="og:description" content="Muestra para el link de la bio. No es un sitio oficial.">
 <meta property="og:image" content="https://cieloweksler.com.ar/wp-content/uploads/2025/06/Backs-Cielo-Weksler6.webp">
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -25,14 +27,15 @@ body{margin:0;min-height:100vh;color:var(--tinta);
   background:linear-gradient(#e6dbd4,var(--crema) 520px) var(--crema);
   font:300 16px/1.5 Outfit,"Helvetica Neue",Arial,sans-serif;text-align:center}
 /* La consulta y los links quedan anclados abajo; el espacio libre va después del botón web */
-main{display:flex;flex-direction:column;min-height:min(100vh,860px);min-height:min(100dvh,860px);width:100%;max-width:440px;margin:0 auto;padding:18px 20px 8px}
+main{display:flex;flex-direction:column;min-height:min(100vh - 26px,860px);min-height:min(100dvh - 26px,860px);width:100%;max-width:440px;margin:0 auto;padding:18px 20px 8px}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 a:focus-visible{outline:2px solid var(--terracota);outline-offset:3px}
+.muestra{margin:0;height:26px;font-size:13px;line-height:26px;font-weight:400;background:#333;color:#fff}
 .logo{display:block;width:234px;height:auto;margin:0 auto 10px}
 
 /* Retrato: arco claro detrás, la figura asoma por encima */
 /* La altura se ajusta a la pantalla para que todo entre sin scroll */
-.retrato{position:relative;flex:none;height:clamp(114px,calc(100vh - 454px),272px);height:clamp(114px,calc(100dvh - 454px),272px);
+.retrato{position:relative;flex:none;height:clamp(88px,calc(100vh - 480px),272px);height:clamp(88px,calc(100dvh - 480px),272px);
   aspect-ratio:236/272;margin:0 auto 16px;overflow:hidden;border-radius:999px 999px 0 0}
 .retrato::before{content:"";position:absolute;inset:8% 0 0;border-radius:999px 999px 0 0;background:linear-gradient(#fffcfa,#efe2d9)}
 .retrato img{position:absolute;left:1%;top:3%;width:98%;height:auto}
@@ -64,6 +67,7 @@ footer a:hover{text-decoration-color:var(--terracota)}
 </style>
 </head>
 <body>
+<p class="muestra">Propuesta de diseño, no es un sitio oficial</p>
 <main>
   <h1><img class="logo" src="img/logo.png?v=2" alt="Cielo Weksler, medicina estética y funcional"></h1>
   <div class="retrato"><img src="img/dra-cielo-weksler.webp" alt="Retrato de la Dra. Cielo Weksler"></div>
