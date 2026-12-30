@@ -24,14 +24,15 @@
 body{margin:0;min-height:100vh;color:var(--tinta);
   background:linear-gradient(#e6dbd4,var(--crema) 520px) var(--crema);
   font:300 16px/1.5 Outfit,"Helvetica Neue",Arial,sans-serif;text-align:center}
-main{width:100%;max-width:440px;margin:0 auto;padding:18px 20px 8px}
+/* La consulta y los links quedan anclados abajo; el espacio libre va después del botón web */
+main{display:flex;flex-direction:column;min-height:min(100vh,860px);min-height:min(100dvh,860px);width:100%;max-width:440px;margin:0 auto;padding:18px 20px 8px}
 a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
 a:focus-visible{outline:2px solid var(--terracota);outline-offset:3px}
 .logo{display:block;width:234px;height:auto;margin:0 auto 10px}
 
 /* Retrato: arco claro detrás, la figura asoma por encima */
 /* La altura se ajusta a la pantalla para que todo entre sin scroll */
-.retrato{position:relative;height:clamp(114px,calc(100vh - 444px),272px);height:clamp(114px,calc(100dvh - 444px),272px);
+.retrato{position:relative;flex:none;height:clamp(114px,calc(100vh - 454px),272px);height:clamp(114px,calc(100dvh - 454px),272px);
   aspect-ratio:236/272;margin:0 auto 16px;overflow:hidden;border-radius:999px 999px 0 0}
 .retrato::before{content:"";position:absolute;inset:8% 0 0;border-radius:999px 999px 0 0;background:linear-gradient(#fffcfa,#efe2d9)}
 .retrato img{position:absolute;left:1%;top:3%;width:98%;height:auto}
@@ -47,7 +48,7 @@ h1{margin:0}
 .principal:hover{background:var(--terracota-osc);border-color:var(--terracota-osc)}
 .principal svg{width:21px;height:21px;fill:currentColor}
 
-h2{margin:18px 0 12px;font:400 20px/1.2 Gloock,"Playfair Display",Georgia,serif}
+h2{margin:auto 0 12px;padding-top:28px;font:400 20px/1.2 Gloock,"Playfair Display",Georgia,serif}
 .consultas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0;padding:0;list-style:none}
 .consultas a{display:block;font-size:13px;line-height:1.25;font-weight:400}
 .consultas span{display:grid;place-items:center;width:54px;height:54px;margin:0 auto 8px;border-radius:50%;
